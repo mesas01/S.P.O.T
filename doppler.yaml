@@ -1,0 +1,10 @@
+setup:
+  - project: spot
+    config: dev_compose
+    path: .
+  - project: spot
+    config: dev
+    path: backend
+  - project: spot-web
+    config: dev
+    path: frontend
